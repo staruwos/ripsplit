@@ -1,15 +1,26 @@
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
+*.py[cod]
 *$py.class
 
 # C extensions
 *.so
 
+
+# RipSplit
+output_tracks/
+.venv/
+*.flac
+*.mp3
+*.wav
+*.cue
+
 # Distribution / packaging
 .Python
 build/
 develop-eggs/
+build/
 dist/
 downloads/
 eggs/
